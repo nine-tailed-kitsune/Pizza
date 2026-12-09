@@ -120,18 +120,18 @@ fun MainScreen() {
         Text("Дополнительные ингредиенты", fontSize = 20.sp)
         Row(verticalAlignment = Alignment.CenterVertically) {
             Checkbox(checked = withCheese, onCheckedChange = { withCheese = it })
-            Text("Сыр +100 ₽")
+            Text("Сыр +100 р.")
         }
         Row(verticalAlignment = Alignment.CenterVertically) {
             Checkbox(checked = withMushrooms, onCheckedChange = { withMushrooms = it })
-            Text("Грибы +80 ₽")
+            Text("Грибы +80 р.")
         }
         Row(verticalAlignment = Alignment.CenterVertically) {
             Checkbox(checked = withBacon, onCheckedChange = { withBacon = it })
-            Text("Бекон +150 ₽")
+            Text("Бекон +150 р.")
         }
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Text("Доставка +200 ₽", fontSize = 20.sp)
+            Text("Доставка +200 р.", fontSize = 20.sp)
             Switch(checked = withDelivery, onCheckedChange = { withDelivery = it })
         }
         Text("Количество: ${quantity.toInt()} шт.", fontSize = 20.sp)
@@ -151,7 +151,7 @@ fun MainScreen() {
                 Text(paymentMethod)
             }
         }
-        Text("Итого: $totalPrice ₽", fontSize = 28.sp)
+        Text("Итого: $totalPrice р.", fontSize = 28.sp)
         Button(
             onClick = { orderMessage = "$clientName, заказ оформлен!" },
             enabled = clientName != "",
